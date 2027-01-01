@@ -1,16 +1,20 @@
-## Hi there 👋
+```text
+  ██████╗ ███████╗
+  ██╔══██╗██╔════╝
+  ██████╔╝█████╗  
+  ██╔══██╗██╔══╝  
+  ██║  ██║███████╗
+  ╚═╝  ╚═╝╚══════╝
+```
 
-<!--
-**d87933338-jpg/d87933338-jpg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**`ʀᴇ`** — solo developer forging low-level fundamentals in **C** & **Rust** before shipping something global in 2027.  
+Founder of **The Coding Club**.
 
-Here are some ideas to get you started:
+| Status | Focus | Stack |
+| :--- | :--- | :--- |
+| `Building (2027)` | Memory, Sockets & Async Engines | `C` · `Rust` · `TypeScript` |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* **Portfolio:** [Live Site](https://re-portfolio-xi.vercel.app/)
+* **Community:** [The Coding Club (Discord)](https://discord.gg/R2G4vt2gsf)
+* **Discord DM:** `@writ4`
+
